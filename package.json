@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  },
+  "name": "united-notes-of-fragrances",
+  "version": "1.0.0",
+  "description": "[![Build status](https://github.com/shopify/dawn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Shopify/dawn/actions/workflows/ci.yml?query=branch%3Amain) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?color=informational)](/.github/CONTRIBUTING.md)",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+        "build": "npx @tailwindcss/cli -i css/application.css -o assets/application.css.liquid -w -m"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SmeetRET/United-notes-of-fragrances.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SmeetRET/United-notes-of-fragrances/issues"
+  },
+  "homepage": "https://github.com/SmeetRET/United-notes-of-fragrances#readme"
+}
