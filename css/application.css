@@ -163,7 +163,7 @@
   h4,
   h5,
   h6 {
-    @apply m-0 !outline-[0] !shadow-none text-primary-900! font-body;
+    @apply m-0 !outline-[0] !shadow-none font-body;
   }
   h1,
   .h1,
