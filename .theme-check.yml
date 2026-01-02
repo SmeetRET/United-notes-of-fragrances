@@ -32,6 +32,8 @@ JSONSyntaxError:
 LiquidHTMLSyntaxError:
   enabled: true
   severity: error
+  ignore:
+  - assets/application.css.liquid
 
 MatchingTranslations:
   enabled: true

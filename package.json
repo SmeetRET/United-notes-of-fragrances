@@ -17,15 +17,15 @@
 		"prettier": "^3.7.4"
 	},
 	"scripts": {
-		"build": "npx @tailwindcss/cli -i css/application.css -o assets/application.css.liquid -w -m",
+	  "build": "npx @tailwindcss/cli -i css/application.css -o assets/application.css.liquid -w -m",
 		"format": "prettier --write snippets/ templates/ sections/ layout/ config/ assets/",
-    "lint": "eslint . --ext .js",
+		"lint": "eslint . --ext .js",
 		"prepare": "husky"
 	},
- "lint-staged": {
-   "*.js": "eslint --fix",
-   "*.{js,jsx,ts,tsx,css,md,liquid}": "prettier --write"
- },
+	"lint-staged": {
+		"*.js": "eslint --fix",
+		"*.{js,jsx,ts,tsx,css,md,liquid}": "prettier --write"
+	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/SmeetRET/United-notes-of-fragrances.git"
