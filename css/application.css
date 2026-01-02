@@ -16,7 +16,8 @@
   --color-light-gray: #f3f3f3;
 
   /* Font-family */
-  --font-body: Poppins, sans-serif;
+  --font-body: Yrsa, serif;
+  --font-paragraph: Poppins, serif;
 
   /* font-weight */
   --font-weight-light: 300;
@@ -157,6 +158,9 @@
   --breakpoint-extlarge_desktop_1: 2000px;
 }
 @layer base {
+  p {
+    @apply font-paragraph text-18 leading-28 font-regular tracking-normal;
+  }
   h1,
   h2,
   h3,
@@ -169,26 +173,32 @@
   .h1,
   .title-h1,
   h2.h1 {
-    @apply font-bold xl:text-48 xl:leading-100p mdscreen6:text-40 mdscreen6:leading-48 text-32 leading-44 tracking-normal uppercase;
+    @apply font-bold xl:text-48 xl:leading-100p mdscreen6:text-40 mdscreen6:leading-48 text-32 leading-44 tracking-normal;
   }
   h2,
   .h2 {
-    @apply font-bold xl:text-40 xl:leading-48 mdscreen6:text-32 mdscreen6:leading-42 text-24 leading-32 tracking-normal uppercase;
+    @apply font-bold xl:text-40 xl:leading-48 mdscreen6:text-32 mdscreen6:leading-42 text-24 leading-32 tracking-normal;
   }
   h3,
   .h3 {
-    @apply font-bold xl:text-32 xl:leading-42 mdscreen6:text-28 mdscreen6:leading-32 text-20 leading-100p tracking-normal uppercase;
+    @apply font-bold xl:text-32 xl:leading-42 mdscreen6:text-28 mdscreen6:leading-32 text-20 leading-100p tracking-normal;
   }
   h4,
   .h4 {
-    @apply font-bold xl:text-24 xl:leading-32 mdscreen6:text-20 mdscreen6:leading-24 text-18 leading-100p tracking-normal uppercase;
+    @apply font-bold xl:text-24 xl:leading-32 mdscreen6:text-20 mdscreen6:leading-24 text-18 leading-100p tracking-normal;
   }
   h5,
   .h5 {
-    @apply font-bold xl:text-20 xl:leading-130p mdscreen6:text-18 mdscreen6:leading-100p text-16 leading-100p tracking-normal uppercase;
+    @apply font-bold xl:text-20 xl:leading-130p mdscreen6:text-18 mdscreen6:leading-100p text-16 leading-100p tracking-normal;
   }
   h6,
   .h6 {
-    @apply font-bold text-18 leading-100p tracking-normal uppercase;
+    @apply font-bold text-18 leading-100p tracking-normal;
   }
+}
+.container_fluid,
+.page-width,
+.ctm-collection .page-width,
+.shopify-policy__container {
+  @apply px-16 mdscreen6:px-30 xl:px-60 max-w-full!;
 }

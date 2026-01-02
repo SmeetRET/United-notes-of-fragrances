@@ -121,13 +121,13 @@
         {%- case block.type -%}
           {%- when 'heading' -%}
             <h2
-              class="banner__heading inline-richtext {{ block.settings.heading_size }} text-primary-800!"
+              class="banner__heading inline-richtext {{ block.settings.heading_size }} text-primary-800 font-body font-semibold text-70 leading-80"
               {{ block.shopify_attributes }}
             >
               {{ block.settings.heading }}
             </h2>
           {%- when 'text' -%}
-            <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+            <div class="banner__text rte {{ block.settings.text_style }} max-w-[775px]" {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
             </div>
           {%- when 'buttons' -%}
@@ -146,6 +146,11 @@
                 >
                   {{- block.settings.button_label_1 | escape -}}
                 </a>
+                <span class="button-arrow">
+                  {%- if block.settings.arrow_image_1 != blank -%}
+                    {{ block.settings.arrow_image_1 | image_url }}
+                  {%- endif -%}
+                </span>
               {%- endif -%}
               {%- if block.settings.button_label_2 != blank -%}
                 <a
@@ -158,6 +163,11 @@
                 >
                   {{- block.settings.button_label_2 | escape -}}
                 </a>
+                <span class="button-arrow">
+                  {%- if block.settings.arrow_image_2 != blank -%}
+                    {{ block.settings.arrow_image_2 | image_url }}
+                  {%- endif -%}
+                </span>
               {%- endif -%}
             </div>
         {%- endcase -%}
@@ -184,16 +194,6 @@
       "type": "image_picker",
       "id": "image_2",
       "label": "t:sections.image-banner.settings.image_2.label"
-    },
-    {
-      "type": "range",
-      "id": "image_overlay_opacity",
-      "min": 0,
-      "max": 100,
-      "step": 10,
-      "unit": "%",
-      "label": "t:sections.image-banner.settings.image_overlay_opacity.label",
-      "default": 0
     },
     {
       "type": "select",
@@ -457,6 +457,17 @@
           "label": "t:sections.image-banner.blocks.buttons.settings.button_style_secondary_1.label"
         },
         {
+          "type": "image_picker",
+          "id": "arrow_image_1",
+          "label": "Arrow Image"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_arrow_image_1",
+          "default": false,
+          "label": "Show Arrow Image on Button 1"
+        },
+        {
           "type": "header",
           "content": "t:sections.image-banner.blocks.buttons.settings.header_2.content"
         },
@@ -477,6 +488,17 @@
           "id": "button_style_secondary_2",
           "default": false,
           "label": "t:sections.image-banner.blocks.buttons.settings.button_style_secondary_2.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "arrow_image_2",
+          "label": "Arrow Image"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_arrow_image_2",
+          "default": false,
+          "label": "Show Arrow Image on Button 2"
         }
       ]
     }
