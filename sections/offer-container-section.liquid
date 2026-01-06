@@ -1,0 +1,40 @@
+<section class="ctm-offer-container flex justify-center bg-dark-brown text-white py-32">
+  <div class="offer_container flex flex-row flex-wrap justify-center items-center gap-[99px] px-6 w-full">
+    {% for content in shop.metaobjects.offer_container.values reversed %}
+      <div class="offer_step flex flex-row items-center gap-16">
+        {% if content.image != blank %}
+          <img
+            src="{{ content.image | image_url: width: 400 }}"
+            alt="{{ content.title | escape }}"
+            width="62"
+            height="62"
+          >
+        {% endif %}
+
+        <div class="flex flex-col">
+          {% if content.title != blank %}
+            <h3 class="text-22 leading-32 font-body">{{ content.title }}</h3>
+          {% endif %}
+
+          {% if content.description != blank %}
+            <p class="text-14 leading-24 font-paragraph">{{ content.description }}</p>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Offer Container",
+  "tag": "section",
+  "class": "ctm-offer-container",
+  "settings": [],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Offer Container"
+    }
+  ]
+}
+{% endschema %}

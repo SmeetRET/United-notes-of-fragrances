@@ -142,15 +142,23 @@
                   {% else %}
                     href="{{ block.settings.button_link_1 }}"
                   {% endif %}
-                  class="button{% if block.settings.button_style_secondary_1 %} button--secondary{% else %} button--primary{% endif %}"
+                  class="flex items-center gap-[3px] bg-medium-brown text-white rounded-[10px] px-4 py-2 w-[250px] h-[47px] justify-center"
                 >
-                  {{- block.settings.button_label_1 | escape -}}
-                </a>
-                <span class="button-arrow">
+                  <span class="text-white">
+                    {{- block.settings.button_label_1 | escape -}}
+                  </span>
+
                   {%- if block.settings.arrow_image_1 != blank -%}
-                    {{ block.settings.arrow_image_1 | image_url }}
+                    <img
+                      src="{{ block.settings.arrow_image_1 | image_url }}"
+                      alt="Arrow"
+                      loading="lazy"
+                      class="w-auto h-auto"
+                      width=""
+                      height=""
+                    >
                   {%- endif -%}
-                </span>
+                </a>
               {%- endif -%}
               {%- if block.settings.button_label_2 != blank -%}
                 <a
